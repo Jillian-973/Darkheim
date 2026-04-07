@@ -24,7 +24,7 @@ Le jeu est jouable directement dans le navigateur via itch.io.
 
 * Prise en main rapide
 * Sessions de jeu courtes
-* Expérience centrée sur l’exploration et/ou l’action *(à ajuster selon ton jeu)*
+* Expérience centrée sur l’exploration et l’action 
 
 ---
 
