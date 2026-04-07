@@ -43,7 +43,7 @@ C’est avant tout un projet d’apprentissage et d’expérimentation.
 ## 🛠️ Technologies utilisées
 
 * Moteur : Godot Engine
-* Langage : GDScript *(ou autre si besoin)*
+* Langage : GDScript
 
 ---
 
@@ -58,9 +58,8 @@ C’est avant tout un projet d’apprentissage et d’expérimentation.
 
 ## 🙌 Crédits
 
-* Développement : [Ton nom]
-* Game jam : [Nom de la jam si tu veux]
-* Assets : [à compléter si nécessaire]
+* Développement : Killian DUMOULIN
+* Game jam : MyDigitalSchool Jam
 
 ---
 
